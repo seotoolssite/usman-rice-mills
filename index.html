@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Usman Rice Mills | Premium Basmati & Non-Basmati Rice Exporters</title>
+  <meta name="description" content="Usman Rice Mills - Leading processor and supplier of Super Kernel Basmati, 1121 Kainat, and IRRI-6 rice in Punjab, Pakistan. Contact us for wholesale & export orders." />
+  <meta name="keywords" content="Usman Rice Mills, Basmati Rice Pakistan, 1121 Kainat Rice, Super Kernel Basmati, Rice Mill Burewala Arifwala, Wholesale Rice Supplier" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Schema.org Technical SEO for Google Rich Results -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Usman Rice Mills",
+    "description": "Premium Rice Processing, Wholesale & Export Mill in Punjab, Pakistan.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressRegion": "Punjab",
+      "addressCountry": "PK"
+    }
+  }
+  </script>
+
+  <style>
+    :root {
+      --primary: #14452f;      /* Deep Emerald Green */
+      --primary-dark: #0b291c;
+      --accent: #d4a338;       /* Royal Harvest Gold */
+      --accent-hover: #b88924;
+      --bg-light: #f9f8f3;     /* Warm Rice Ivory */
+      --white: #ffffff;
+      --text-dark: #1f2937;
+      --text-muted: #4b5563;
+      --whatsapp: #25D366;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; scroll-behavior: smooth; }
+    body { background-color: var(--bg-light); color: var(--text-dark); line-height: 1.6; overflow-x: hidden; }
+
+    /* Navigation */
+    header {
+      background: rgba(20, 69, 47, 0.97);
+      color: var(--white);
+      padding: 15px 5%;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    }
+    .logo { font-size: 22px; font-weight: 800; letter-spacing: 0.5px; color: var(--white); display: flex; align-items: center; gap: 8px; }
+    .logo span { color: var(--accent); }
+    nav { display: flex; gap: 20px; align-items: center; }
+    nav a { color: var(--white); text-decoration: none; font-size: 15px; font-weight: 500; transition: color 0.3s; }
+    nav a:hover { color: var(--accent); }
+    .nav-btn { background: var(--accent); color: var(--primary-dark); padding: 8px 16px; border-radius: 6px; font-weight: 700; }
+    .nav-btn:hover { background: var(--accent-hover); color: var(--white); }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, rgba(11, 41, 28, 0.92), rgba(20, 69, 47, 0.88)),
+                  radial-gradient(circle at top right, #d4a338 0%, transparent 45%);
+      color: var(--white);
+      padding: 85px 5% 75px;
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(212, 163, 56, 0.2);
+      border: 1px solid var(--accent);
+      color: var(--accent);
+      padding: 5px 14px;
+      border-radius: 50px;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 18px;
+      letter-spacing: 0.5px;
+    }
+    .hero h1 { font-size: clamp(28px, 5vw, 46px); font-weight: 800; margin-bottom: 16px; line-height: 1.2; }
+    .hero h1 span { color: var(--accent); }
+    .hero p { font-size: 17px; max-width: 720px; margin: 0 auto 30px; color: #e5e7eb; }
+    .hero-btns { display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; }
+    .btn-primary {
+      background: var(--whatsapp);
+      color: var(--white);
+      padding: 14px 28px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 16px;
+      box-shadow: 0 6px 20px rgba(37, 211, 102, 0.35);
+      transition: transform 0.3s ease;
+    }
+    .btn-primary:hover { transform: translateY(-3px); }
+    .btn-secondary {
+      background: transparent;
+      border: 2px solid var(--accent);
+      color: var(--white);
+      padding: 12px 26px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 16px;
+      transition: all 0.3s ease;
+    }
+    .btn-secondary:hover { background: var(--accent); color: var(--primary-dark); }
+
+    /* Stats Counter Bar */
+    .stats-bar {
+      background: var(--white);
+      max-width: 1000px;
+      margin: -35px auto 40px;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+      text-align: center;
+      border-bottom: 4px solid var(--accent);
+    }
+    .stat-item h3 { font-size: 32px; color: var(--primary); font-weight: 800; }
+    .stat-item p { font-size: 14px; color: var(--text-muted); font-weight: 600; }
+
+    /* Sections */
+    .section { padding: 55px 5%; max-width: 1150px; margin: 0 auto; }
+    .section-header { text-align: center; margin-bottom: 40px; }
+    .section-header h2 { font-size: 30px; color: var(--primary); margin-bottom: 8px; }
+    .section-header p { color: var(--text-muted); max-width: 600px; margin: 0 auto; }
+
+    /* Filter Tabs */
+    .filter-tabs { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-bottom: 30px; }
+    .tab-btn {
+      padding: 9px 20px;
+      border: 2px solid var(--primary);
+      background: transparent;
+      color: var(--primary);
+      border-radius: 30px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+    .tab-btn.active, .tab-btn:hover { background: var(--primary); color: var(--white); }
+
+    /* Rice Catalog Grid */
+    .catalog-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+    .rice-card {
+      background: var(--white);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .rice-card:hover { transform: translateY(-7px); box-shadow: 0 12px 25px rgba(0,0,0,0.12); }
+    .card-banner {
+      height: 130px;
+      background: linear-gradient(135deg, #14452f, #236b4b);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      position: relative;
+    }
+    .grain-tag {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background: var(--accent);
+      color: var(--primary-dark);
+      font-size: 11px;
+      padding: 3px 10px;
+      border-radius: 20px;
+      font-weight: 800;
+    }
+    .card-body { padding: 20px; }
+    .card-body h3 { font-size: 20px; color: var(--primary); margin-bottom: 8px; }
+    .specs { list-style: none; margin: 12px 0 18px; font-size: 14px; color: var(--text-muted); }
+    .specs li { padding: 4px 0; border-bottom: 1px dashed #e5e7eb; }
+    .card-btn {
+      display: block;
+      text-align: center;
+      background: var(--primary);
+      color: var(--white);
+      padding: 11px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.3s;
+    }
+    .card-btn:hover { background: var(--whatsapp); }
+
+    /* Infrastructure / Gallery Cards */
+    .infra-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+    .infra-card {
+      background: var(--white);
+      padding: 25px;
+      border-radius: 10px;
+      border-left: 5px solid var(--accent);
+      box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+    }
+    .infra-card h4 { color: var(--primary); font-size: 18px; margin-bottom: 8px; }
+    .infra-card p { font-size: 14px; color: var(--text-muted); }
+
+    /* Bulk Inquiry Form */
+    .inquiry-box {
+      background: var(--white);
+      padding: 35px;
+      border-radius: 14px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+      max-width: 680px;
+      margin: 0 auto;
+      border-top: 5px solid var(--primary);
+    }
+    .form-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; margin-bottom: 15px; }
+    label { display: block; font-size: 14px; font-weight: 600; margin-bottom: 5px; color: var(--primary-dark); }
+    input, select, textarea {
+      width: 100%;
+      padding: 11px;
+      border: 1px solid #d1d5db;
+      border-radius: 6px;
+      font-size: 15px;
+    }
+    .submit-wa {
+      width: 100%;
+      background: var(--whatsapp);
+      color: var(--white);
+      border: none;
+      padding: 14px;
+      font-size: 16px;
+      font-weight: 700;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 10px;
+      transition: opacity 0.3s;
+    }
+    .submit-wa:hover { opacity: 0.92; }
+
+    /* Scroll Reveal Animation Class */
+    .reveal { opacity: 0; transform: translateY(25px); transition: all 0.7s ease-out; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    /* Floating WhatsApp Button */
+    .float-wa {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      background: var(--whatsapp);
+      color: var(--white);
+      padding: 13px 20px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 700;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.25);
+      z-index: 999;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    footer { background: var(--primary-dark); color: #d1d5db; text-align: center; padding: 30px 5%; margin-top: 50px; font-size: 14px; }
+    footer strong { color: var(--accent); }
+
+    @media (max-width: 650px) {
+      nav { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">🌾 USMAN <span>RICE MILLS</span></div>
+    <nav>
+      <a href="#catalog">Rice Varieties</a>
+      <a href="#machinery">Mill & Quality</a>
